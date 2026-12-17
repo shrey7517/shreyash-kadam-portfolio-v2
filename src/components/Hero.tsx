@@ -87,9 +87,12 @@ export default function Hero() {
           </motion.p>
         </div>
 
-        {/* Resume CTA */}
+        {/* Resume & Alternate Portfolio CTAs */}
         <div className="overflow-hidden pt-4">
-          <motion.div variants={textVariants}>
+          <motion.div
+            variants={textVariants}
+            className="flex flex-wrap items-center gap-3"
+          >
             <a
               href="/resume/Shreyash_Kadam_Resume.pdf"
               target="_blank"
@@ -98,6 +101,16 @@ export default function Hero() {
               className="inline-flex items-center gap-3 font-mono text-xs tracking-[0.2em] uppercase px-5 py-2.5 rounded-full border border-text-cream/20 text-text-cream hover:border-accent-orange hover:text-accent-orange transition-colors duration-300"
             >
               <span>[ VIEW / DOWNLOAD RESUME ]</span>
+            </a>
+
+            <a
+              href="https://sk-portfolio-firebase-d1e7f.web.app/contact.html"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-hover="pointer"
+              className="inline-flex items-center gap-3 font-mono text-xs tracking-[0.2em] uppercase px-5 py-2.5 rounded-full border border-accent-gold/25 text-accent-gold hover:border-accent-orange hover:text-accent-orange transition-colors duration-300"
+            >
+              <span>[ ANOTHER VERSION OF PORTFOLIO ↗ ]</span>
             </a>
           </motion.div>
         </div>

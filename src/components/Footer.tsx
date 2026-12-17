@@ -21,6 +21,9 @@ const PHONE_DISPLAY = "+91 75170 28731";
 // INSTAGRAM CONFIGURATION PATH
 const INSTAGRAM_URL = "https://www.instagram.com/the_maratha7/";
 
+// ALTERNATE PORTFOLIO VERSION URL
+const ALT_PORTFOLIO_URL = "https://sk-portfolio-firebase-d1e7f.web.app/contact.html";
+
 export default function Footer() {
   const lenis = useLenis();
 
@@ -112,6 +115,17 @@ export default function Footer() {
               className="text-sm sm:text-base font-mono tracking-widest text-accent-gold hover:text-accent-orange transition-colors duration-300 px-4 py-2"
             >
               [RESUME PDF]
+            </a>
+          </MagneticButton>
+
+          <MagneticButton range={60} strength={0.4} data-hover="magnetic">
+            <a
+              href={ALT_PORTFOLIO_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-sm sm:text-base font-mono tracking-widest text-accent-gold hover:text-accent-orange transition-colors duration-300 px-4 py-2"
+            >
+              [ALT PORTFOLIO VERSION]
             </a>
           </MagneticButton>
         </div>
