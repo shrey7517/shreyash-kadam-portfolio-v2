@@ -1,0 +1,112 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background-dark: #050507;
+  --color-text-cream: #f8fafc;
+  --color-text-muted: #94a3b8;
+  --color-accent-gold: #cbd5e1;
+  --color-accent-orange: #ff5e3a;
+  
+  --font-display: var(--font-display);
+  --font-sans: var(--font-sans);
+  --font-serif-custom: var(--font-serif-custom);
+  
+  --animate-marquee: marquee 34s linear infinite;
+}
+
+@keyframes marquee {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+:root {
+  --background: #050507;
+  --foreground: #f8fafc;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Hide default cursor on desktop devices with hover support */
+@media (hover: hover) and (pointer: fine) {
+  body, a, button, input, textarea, select, [role="button"], .interactive-hover {
+    cursor: none !important;
+  }
+}
+
+/* Custom Scrollbar for Lenis smooth scrolling */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+.lenis.lenis-scrolling iframe {
+  pointer-events: none;
+}
+
+/* Custom text stroke utilities for outline-only massive typography */
+.text-outline {
+  -webkit-text-stroke: 1.5px #f8fafc;
+  color: transparent;
+}
+
+.text-outline-muted {
+  -webkit-text-stroke: 1px rgba(248, 250, 252, 0.2);
+  color: transparent;
+}
+
+/* Vast Negative Space & Obys Agency visual tweaks */
+::selection {
+  background-color: #ff5e3a;
+  color: #050507;
+}
+
+/* Hide horizontal scrollbar globally */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #050507;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #222;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #333;
+}
+
+/* Hide utility scrollbars on compact mobile nav */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
